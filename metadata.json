@@ -1,0 +1,5 @@
+{
+  "name": "Stanshop G-star love musik",
+  "description": "AI-powered music creation, instrumentation, and mastering platform. Created by noumon Stanislas.",
+  "requestFramePermissions": ["microphone"]
+}
